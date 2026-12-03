@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inboxly Privacy Policy</title>
+<style>
+  body { font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; max-width: 680px; margin: 0 auto; padding: 32px 16px; color: #10202e; background: #fff; }
+  h1 { font-size: 1.6rem; margin-bottom: 0; }
+  .meta { color: #555; margin-top: 4px; }
+  h2 { font-size: 1.1rem; margin-top: 1.8em; }
+  ul { padding-left: 1.2em; }
+  li { margin: 6px 0; }
+  footer { margin-top: 2.5em; color: #555; font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<h1>Inboxly Privacy Policy</h1>
+<p class="meta">App: Inboxly (com.coderhub.inboxly) · Developer: CoderHub26 · Effective: 3 December 2026</p>
+
+<h2>Summary</h2>
+<p>Inboxly is an SMS organizer for Android. It sorts your text messages into Personal, Transactions, OTP and Promotions, copies one-time codes for you, reminds you about bills and shows a monthly spending summary. <strong>Your messages stay on your phone and on devices you link yourself. They never go to a server.</strong> There are no accounts, no ads, no analytics and no cloud sync.</p>
+
+<h2>What Inboxly reads and stores</h2>
+<ul>
+  <li><strong>Text messages.</strong> Inboxly reads and sends texts through Android's message store, only while it is your default SMS app. Without that role it does not read, scan or send anything, and it says so on screen.</li>
+  <li><strong>Picture messages (MMS).</strong> When a picture message arrives, Inboxly downloads it through your carrier's MMS service over mobile data and stores it in Android's message store. The developer runs no server for this.</li>
+  <li><strong>Contacts.</strong> Read on the device, only to show names instead of numbers.</li>
+  <li><strong>Small derived records.</strong> The category of each message, one-time codes, bill due dates and amounts, and transaction amounts, accounts and payees, kept in the app's private database for the OTP, Reminders and Money screens.</li>
+  <li><strong>Your choices.</strong> Category overrides, pinned, archived and blocked senders, drafts, and settings.</li>
+  <li><strong>The clipboard.</strong> A code is copied only when you tap "Copy code", and it is marked as sensitive so it is not shown in the copy preview or by the keyboard.</li>
+</ul>
+
+<h2>Backup and restore</h2>
+<p>When you ask for a backup, Inboxly writes a file to the place you choose with Android's file picker. It holds your messages, picture messages with their pictures, categories, bill states and settings. You can protect it with a password: the whole file is then encrypted (AES-256-GCM with a key derived by PBKDF2), and it cannot be opened without that password, not even by Inboxly. Inboxly never uploads a backup anywhere.</p>
+
+<h2>Local network link (off by default)</h2>
+<p>Inboxly can let your own computer, tablet or second phone read and send your texts through your phone, like a desktop messaging app. It is off until you turn it on in Settings › Linked devices.</p>
+<ul>
+  <li>It uses the internet permission only to accept connections on your own network. It never connects to any server on the internet, and the developer receives nothing.</li>
+  <li>Turning it on asks for your phone's screen lock. Only private addresses (home or office Wi-Fi, or the phone's own hotspot) are accepted, and only when they arrive on the phone's Wi-Fi, Ethernet or hotspot connection. If you also turn on "Allow over Tailscale", devices in your own tailnet can connect through the phone's Tailscale VPN; Inboxly still talks only to them, never to a server.</li>
+  <li>A device needs the 6-digit code shown on your phone, and you then allow it on the phone, where you see its name, type and address. Each device gets its own key, which you can revoke at any time. Only a one-way hash of each key is stored, and a device you have not used for 30 days is unlinked.</li>
+  <li>Every connection is encrypted (HTTPS). The phone shows its full certificate fingerprint so you can compare it with the certificate your browser shows before you type the code. The phone asks you to confirm before a code is shown, and tells you when a new device is linked.</li>
+  <li>One-time codes are hidden from linked devices unless you switch them on for that device.</li>
+  <li>While the link is on, a notification on the phone says so.</li>
+</ul>
+
+<h2>What Inboxly does not do</h2>
+<ul>
+  <li>It sends nothing to any server: no developer server, no cloud, no third party. Network access is used only for the optional local network link.</li>
+  <li>It has no ads, no analytics, no crash reporting, no accounts and no cloud sync, and it contains no advertising or analytics SDKs.</li>
+  <li>It does not share, sell or upload your messages or anything derived from them.</li>
+  <li>It does not ask for the microphone, camera or location.</li>
+</ul>
+
+<h2>Deleting your data</h2>
+<ul>
+  <li>Delete a conversation from its menu; this removes the messages from Android's message store.</li>
+  <li>Automatic cleanup (off by default) deletes one-time-code messages older than 24 hours and promotions older than 30 days. It never deletes bank alerts or anything with a completed payment.</li>
+  <li>Unlink a device, or unlink all devices and reset the certificate, in Settings › Linked devices.</li>
+  <li>Uninstalling Inboxly removes its database, drafts and settings. Messages in Android's message store stay on the phone, as they were before Inboxly was installed.</li>
+</ul>
+
+<h2>Children</h2>
+<p>Inboxly is not directed at children and collects no personal data from anyone.</p>
+
+<footer>Questions about this policy can be sent to the developer contact listed on the Google Play page for Inboxly.</footer>
+</body>
+</html>
